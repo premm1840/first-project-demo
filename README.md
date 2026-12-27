@@ -1,3 +1,3 @@
 # first-project-demo
-First demo project
+First demo project.
 Author - prem
